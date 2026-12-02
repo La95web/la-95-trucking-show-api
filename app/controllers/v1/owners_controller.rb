@@ -28,6 +28,6 @@ class V1::OwnersController < ApplicationController
   private
 
   def owner_params
-    params.require(:owner).permit(:company, :description, :location, :salary, :experience, :qualities, :language, :main_image, :thumbnail, :uploaded_at)
+    params.require(:owner).permit(:company, :description, :location, :salary, :experience, :qualities, :language, :main_image, :thumbnail, :uploaded_at, :phone)
   end
 end
